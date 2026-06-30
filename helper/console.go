@@ -24,7 +24,7 @@ func (console Console) Log(messageType string, message string) {
 		fmt.Printf(NoticeColor, message)
 		fmt.Println("")
 	} else if messageType == "Error" {
-		fmt.Printf(WarningColor, message)
+		fmt.Printf(ErrorColor, message)
 		fmt.Println("")
 	} else if messageType == "Warning" {
 		fmt.Printf(WarningColor, message)
